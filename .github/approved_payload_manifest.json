@@ -1,0 +1,34 @@
+{
+  "dist_info_files": {
+    "physis_lab-0.1.4.dist-info/METADATA": "367454255e30fd1eefc63e542ec3d1b6b8479b95d48d4ba123dfda23ae2f9912",
+    "physis_lab-0.1.4.dist-info/RECORD": "42751996c30f3bbcb49764f53ae9e7b46252e8f27870246cb31a945eed3d6754",
+    "physis_lab-0.1.4.dist-info/WHEEL": "ff309ddcdd65ebd02bc724dbf2bcc4a0ff53a5b61792a44548d383e4ebb19d3b",
+    "physis_lab-0.1.4.dist-info/entry_points.txt": "2b0c232bcc3e62986a629a6957be6cd38ae078d4d8e2f7143c957f064b17ecd2",
+    "physis_lab-0.1.4.dist-info/licenses/LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "physis_lab-0.1.4.dist-info/top_level.txt": "6df732c24f31fe60d60d1970d3cb85af1f30925743bd3c79b9fbe8486da4d363"
+  },
+  "dist_name": "physis-lab",
+  "expected_wheel_generator": "setuptools (80.9.0)",
+  "installed_file_count": 6,
+  "installed_files": {
+    "physis_lab/__init__.py": "6dc22cda9194399931faa6494d01cd5014009747d81da855985f582b4fdc9bba",
+    "physis_lab/__main__.py": "c3eb087a38d8b1835071b352383533ca9f9830aed64abf18fdd6e07ad7ea8156",
+    "physis_lab/benchmarks.py": "8b918dc1c6ef041f0b555945e7f0c2aedc60a7dc6bcccf9b30472d6f9318945d",
+    "physis_lab/demos.py": "f2caba6f84c6c012bfa38cb4333b8d0c34f6f2eacef3aac51ab0fdfd15b91c14",
+    "physis_lab/interventions.py": "8cded9d607138eba59b987b964ee6bca5df1f09173c8a53b3a3055536e0d9a91",
+    "physis_lab/observatory.py": "29cf4069db2a0fd06208305690adff46398d511185a21853d797858301df7249"
+  },
+  "py_pkg": "physis_lab",
+  "repo": "physis-lab",
+  "schema_version": "open-library-approved-payload-manifest/v2",
+  "source_anchor_sha256": {
+    "CITATION.cff": "8709cb740f167e2e826f44cd4c87098e9523f2102079741d48ae87141170ae14",
+    "LICENSE": "61a195078c8d591bb2b2e8ef6e8e76cf0a19b560ca2046e2d5fa76b0d03f0989",
+    "README.md": "00d6ad6a19dafebb9ee627700841b1e309161be9f1f6dbb684eb88bdca313633",
+    "pyproject.toml": "4c80e46ccd702625416365bcf86cbf49dcc91b0257f551b73cf016a6ba24a9f8"
+  },
+  "source_date_epoch": 1798761600,
+  "version": "0.1.4",
+  "wheel_dist_info_sha256": "e9b2bda5c646b1a4e50bc109d6bc87bc2869f29ba95a5a761c85d63de8f60422",
+  "wheel_installed_payload_sha256": "6953c043de29c28b156c5513188ae1563ede1f0f16b61d2f545a1fdd1cd6f970"
+}

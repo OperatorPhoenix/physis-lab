@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "physis-lab"
+version = "0.1.4"
+description = "Non-invasive readout observatory, counterfactual interventions, standalone developmental benchmarks, and fast (<10s) reproducible PHYSIS demos."
+readme = "README.md"
+license = "LicenseRef-MITNC-1.1"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "physis-dynamics>=0.1.4,<0.2",
+    "physis-worlds>=0.1.4,<0.2"
+]
+
+[project.urls]
+Homepage = "https://github.com/OperatorPhoenix/physis-lab"
+Repository = "https://github.com/OperatorPhoenix/physis-lab"
+
+[project.scripts]
+physis-lab = "physis_lab.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"*" = ["*.json", "*.md", "*.txt"]

@@ -1,0 +1,17 @@
+{
+  "canonical_source_revision": "f4301b80e009dd91c6c2f671c394a31490a7b162",
+  "github_repo": "physis-lab",
+  "intended_public_release_date": "2027-01-01",
+  "license": "LicenseRef-MITNC-1.1",
+  "package": "physis-lab",
+  "repository_url": "https://github.com/OperatorPhoenix/physis-lab",
+  "schema_version": "open-library-release-manifest/v1",
+  "source_date_epoch": 1798761600,
+  "upstream_pins": {
+    "arche-dynamics": "f720290e39d7e282e2d97f2bce05de5dc96db210",
+    "physis": "f390444648132482ccf8374d9d3c6a5da2a50c3e",
+    "physis-worlds": "a0a67699709acf2cb897d2978b8650da2947a425",
+    "theia": "93c83fe25a1783a3706cd325d8875fc76d725d34"
+  },
+  "version": "0.1.4"
+}
